@@ -1,0 +1,1 @@
+The PC port of _Project Enigma_ will be the benchmark for the other versions to live up to, as it is very customisable and flexible (thanks to FTE Quake) and can run at very high resolutions and frame rates. However, it will not be the platform _Enigma_ will be designed around, as it is more effective to start with the lowest platform and work up to prevent continuity errors.
