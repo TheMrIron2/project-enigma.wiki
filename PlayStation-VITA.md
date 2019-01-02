@@ -1,0 +1,1 @@
+_Project Enigma_ is also targeting PlayStation VITA (PSVita) alongside PSP and PC. The reason for this is because the Vita is a growing, emerging homebrew platform, and will run Enigma very smoothly. The Vita's dual stick layout will also make _Enigma_ comfortable to control, and the Vita has a more developed Quake port than other systems such as Switch.
