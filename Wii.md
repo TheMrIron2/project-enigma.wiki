@@ -1,1 +1,0 @@
-The Wii is the most experimental target platform of _Project Enigma_ for many reasons. We are testing the waters of how well this will work on unfamiliar platforms and we are also seeing how viable other platforms are. The Wii was a popular homebrew platform so we will see how far their Quake port has come and whether or not future projects are viable.
